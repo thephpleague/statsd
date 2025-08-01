@@ -139,7 +139,7 @@ class Client implements StatsDClient
      * Increment a metric
      *
      * @param string|array $metrics    Metric(s) to increment
-     * @param int          $delta      Value to decrement the metric by
+     * @param int          $delta      Value to increment the metric by
      * @param float        $sampleRate Sample rate of metric
      * @param array        $tags       A list of metric tags values
      *
@@ -168,7 +168,7 @@ class Client implements StatsDClient
      * Decrement a metric
      *
      * @param string|array $metrics    Metric(s) to decrement
-     * @param int          $delta      Value to increment the metric by
+     * @param int          $delta      Value to decrement the metric by
      * @param float          $sampleRate Sample rate of metric
      * @param array        $tags       A list of metric tags values
      *
